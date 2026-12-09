@@ -1,0 +1,82 @@
+body {
+    font-family: tahoma;
+    direction: rtl;
+    color: #333333;
+}
+h1 {
+    color: #355c7d;
+    text-align: center;
+    font-size: 32px;
+}
+h2 {
+    color: #527b91;
+    font-size: 24px;
+}
+p {
+    font-size: 16px;
+    line-height: 2;
+    color: #444444;
+    text-align: justify;
+}
+a {
+    color: #355c7d;
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover {
+    color: #c17b70;
+}
+a {
+    margin: 10px;
+    padding: 5px;
+    display: inline-block;
+}
+div {
+    background-color:  rgba(255, 255, 255, 0.75);
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+div img {
+    width: 180px;
+    height: 250px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+div p {
+    color: #355c7d;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.books {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center ;
+    gap: 20px;
+}
+.books {
+    width: 200px;
+    text-align: center;
+}
+.books span {
+    display: block;
+    color: #777777;
+    font-size: 14px;
+    margin-top: 8px;
+}
+.books {
+    transition: all 0.3s ease;
+}
+.books:hover {
+    transform: translate(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.books img {
+    transition: transform 0.3s ease;
+}
+.books img:hover {
+    transform: scale(1.05);
+}

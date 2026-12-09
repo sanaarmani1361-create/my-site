@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <link rel="stylesheet"
+  href="style.css"
+  <meta charset="utf-8"
+  < meta name="viewport " content="width= device-width, initial-scale=1"
+  <title>صفحه من </title>
+  <style>
+  body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-image: url("bg.png");
+  background-size: cover;
+  background-attachment:fixed ;
+  padding: 20px;}
+  h1 {color:#2b6cb0} 
+  .card {
+    background: rgba(255, 255, 255, 0.8);
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+  }
+  .card h1, .card p, .card h2 {
+    text-align: center;
+  }
+  a {color: #2b6cb0; text-decoration: none;}
+  a:hover {color: #e53e3e;text-decoration: underline;}
+  .avatar{
+    display: block;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 15px;
+  }
+.skills-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: center;
+    justify-content: center;
+    gap: 10px;
+}
+.skills-list li {
+    background-color: #eaf1f5;
+    color: #607d8b;
+    padding: 8px 15px ;
+    border-radius: 20px;
+    font-size: 14px;
+}
+.Books {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.Books {
+    width: 120px;
+    padding: 10px;
+    background-color: #f3f6f8;
+    border-radius: 12px;
+    text-align: center;
+}
+.Books img {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    height: 160px;
+    display: block;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+.Books p {
+    font-weight: bold;
+    margin: 8px 0 4px;
+}
+.Books span {
+    font-size: 13px;
+    color: #777;
+}
+</style>
+ </head>
+<body>
+<div class="card">
+  <img class="avatar" src="profile.png" alt="عکس من">
+  <h1>درباره من</h1>
+  <p>ثنا شفیعی هستم متولد 1386 در حال یادگیری برنامه نویسی و کد نویسی هستم. خوشحال میشم از من حمایت کنید.</p>
+  <h2 style="color: #8daec5;"> my education</h2>
+  <p>
+    دانشجوی رشته علوم و مهندسی جنگل در دانشگاه تهران هستم 
+    و در مسیر تحصیل دانشگاهی،به گسترش دانش و شناخت تخصصی
+    خود در این حوزه می پردازم.
+  </p>
+  <h2 style="color: #8daec5;"> technology and programming</h2>
+  <p>
+    به دنیای تکنولوژی و برنامه نویسی علاقه مندم و در حال یادگیری و توسعه مهارت هایم در زمینه برنامه نویسی و طراحی وب هستم.
+  </p>
+  <ul class="skills-list">
+    <li>python - یادگیری مبانی برنامه نویسی</li>
+    <li>Html - یادگیری ساختار صفحات وب</li>
+    <li> css - یادگیری طراحی صفحات وب</li>
+    <li>web development - آشنایی با فرایند توسعه وب</li>
+  </ul>
+  <h2 style="color: #8daec5;">Book I love</h2>
+
+  <div class="books">
+  
+    <div class="books">
+        <img src="books/marg.jpg"
+        alt="مرگ ایوان ایلیچ">
+                 <p>مرگ ایوان ایلیچ</p>
+                 <span>لئو تولستوی</span>
+    </div>
+    <div class="books">
+        <img src="books/saghaa.jpg"
+        alt="سقای آب و ادب">
+                 <p>سقای آب و ادب</p>
+                 <span>سید مهدی شجاعی</span>
+    </div>
+    <div class="books">
+      <img src="books/samphony.jpg"
+      alt="سمفونی مردگان">
+                <p>سمفونی مردگان</p>
+                <span>عباس معروفی</span>
+    </div>
+    
+    <div class="books">
+        <img src="books/shabro.jpg"
+        alt="شب های روشن">
+              <p> شب های روشن</p>
+              <span>تئودور داستایفسکی</span>
+    </div>
+  <a href="index.html">بازگشت به صفحه اصلی</a>
+</div>
+</body>
+</html>
