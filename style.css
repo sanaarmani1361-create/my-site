@@ -51,32 +51,32 @@ div p {
     font-weight: bold;
     margin-top: 15px;
 }
-.books {
+.book {
     display: flex;
     flex-wrap: wrap;
     justify-content:center ;
     gap: 20px;
 }
-.books {
+.book {
     width: 200px;
     text-align: center;
 }
-.books span {
+.book span {
     display: block;
     color: #777777;
     font-size: 14px;
     margin-top: 8px;
 }
-.books {
+.book {
     transition: all 0.3s ease;
 }
-.books:hover {
+.book:hover {
     transform: translate(-8px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
-.books img {
+.book img {
     transition: transform 0.3s ease;
 }
-.books img:hover {
+.book img:hover {
     transform: scale(1.05);
 }
